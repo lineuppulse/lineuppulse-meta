@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.0.0",
-  "build_number": 1,
-  "changelog": "Initial release",
+  "latest_version": "1.0.1",
+  "build_number": 2,
+  "changelog": "Fixed league loading after Fantrax API update + improved background lineup push alerts.",
   "download_url": "https://t.me/lineuppulse",
   "notice": ""
 }
